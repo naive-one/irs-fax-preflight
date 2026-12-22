@@ -1,0 +1,9 @@
+site_name: irs-fax-preflight
+site_description: Zero-dependency CLI & technical reference for IRS Form 2553, SS-4, and 2848 state fax routing and ITU-T Group 3 204x196 DPI monochrome fax preflight checks.
+site_url: https://irs-fax-preflight.readthedocs.io/
+repo_url: https://github.com/naive-one/irs-fax-preflight
+repo_name: naive-one/irs-fax-preflight
+nav:
+  - Overview: index.md
+  - IRS Form 2553 & SS-4 State Routing: irs-routing.md
+  - ITU-T Group 3 204x196 DPI Preflight: group3-preflight.md
