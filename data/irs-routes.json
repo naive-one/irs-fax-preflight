@@ -1,0 +1,94 @@
+{
+  "lastVerified": "2026-12-22",
+  "source": "IRS official Where to File instructions for Forms 2553, SS-4, and 2848/8821",
+  "routes": [
+    {
+      "id": "2553-kc",
+      "form": "2553",
+      "label": "IRS Form 2553 — Eastern & Midwest States (Kansas City)",
+      "office": "Department of the Treasury, Internal Revenue Service, Kansas City, MO 64999",
+      "faxHyphen": "855-887-7734",
+      "faxDisplay": "(855) 887-7734",
+      "faxE164": "+18558877734",
+      "states": [
+        "CT", "DE", "DC", "GA", "IL", "IN", "KY", "ME", "MD", "MA",
+        "MI", "NH", "NJ", "NY", "NC", "OH", "PA", "RI", "SC", "TN",
+        "VT", "VA", "WV", "WI"
+      ],
+      "notes": "For S-Corp elections where principal business office is in an Eastern or Midwest state."
+    },
+    {
+      "id": "2553-ogden",
+      "form": "2553",
+      "label": "IRS Form 2553 — Western & Southern States (Ogden)",
+      "office": "Department of the Treasury, Internal Revenue Service, Ogden, UT 84201",
+      "faxHyphen": "855-214-7520",
+      "faxDisplay": "(855) 214-7520",
+      "faxE164": "+18552147520",
+      "states": [
+        "AL", "AK", "AZ", "AR", "CA", "CO", "FL", "HI", "ID", "IA",
+        "KS", "LA", "MN", "MS", "MO", "MT", "NE", "NV", "NM", "ND",
+        "OK", "OR", "SD", "TX", "UT", "WA", "WY"
+      ],
+      "notes": "For S-Corp elections where principal business office is in a Western or Southern state."
+    },
+    {
+      "id": "ss4-domestic",
+      "form": "ss4",
+      "label": "IRS Form SS-4 — Domestic US Entities (EIN Fax)",
+      "office": "Internal Revenue Service, Attn: EIN Operation, Cincinnati, OH 45999",
+      "faxHyphen": "855-641-6935",
+      "faxDisplay": "(855) 641-6935",
+      "faxE164": "+18556416935",
+      "states": ["ALL_US"],
+      "notes": "For entities with a principal business office inside the 50 US states or DC."
+    },
+    {
+      "id": "ss4-intl",
+      "form": "ss4",
+      "label": "IRS Form SS-4 — International Applicants (Toll-Free US Fax)",
+      "office": "Internal Revenue Service, Attn: EIN International Operation, Cincinnati, OH 45999",
+      "faxHyphen": "855-215-1627",
+      "faxDisplay": "(855) 215-1627",
+      "faxE164": "+18552151627",
+      "altOutsideUs": "304-707-9471",
+      "states": ["INTL"],
+      "notes": "For non-US entities with no legal residence or principal business office in the US (outside-US alt: 304-707-9471)."
+    },
+    {
+      "id": "2848-memphis",
+      "form": "2848",
+      "label": "IRS Form 2848 / 8821 — Eastern States (Memphis CAF Unit)",
+      "office": "Internal Revenue Service, Memphis CAF Unit, Memphis, TN 37501",
+      "faxHyphen": "855-214-7519",
+      "faxDisplay": "(855) 214-7519",
+      "faxE164": "+18552147519",
+      "states": [
+        "AL", "AR", "CT", "DE", "DC", "FL", "GA", "IL", "IN", "KY",
+        "LA", "ME", "MD", "MA", "MI", "MS", "NH", "NJ", "NY", "NC",
+        "OH", "PA", "RI", "SC", "TN", "VT", "VA", "WV"
+      ],
+      "notes": "Power of Attorney (Form 2848) & Tax Information Authorization (Form 8821) for Eastern states."
+    },
+    {
+      "id": "2848-ogden",
+      "form": "2848",
+      "label": "IRS Form 2848 / 8821 — Western States (Ogden CAF Unit)",
+      "office": "Internal Revenue Service, Ogden CAF Unit, Ogden, UT 84201",
+      "faxHyphen": "855-214-7522",
+      "faxDisplay": "(855) 214-7522",
+      "faxE164": "+18552147522",
+      "states": [
+        "AK", "AZ", "CA", "CO", "HI", "ID", "IA", "KS", "MN", "MO",
+        "MT", "NE", "NV", "NM", "ND", "OK", "OR", "SD", "TX", "UT",
+        "WA", "WI", "WY"
+      ],
+      "notes": "Power of Attorney (Form 2848) & Tax Information Authorization (Form 8821) for Western states."
+    }
+  ],
+  "retailBenchmarks": [
+    { "id": "fedex", "name": "FedEx Office", "firstPageUsd": 2.19, "additionalPageUsd": 2.19 },
+    { "id": "ups", "name": "The UPS Store", "firstPageUsd": 2.0, "additionalPageUsd": 1.5 },
+    { "id": "staples", "name": "Staples Print & Marketing", "firstPageUsd": 2.29, "additionalPageUsd": 1.79 }
+  ]
+}
