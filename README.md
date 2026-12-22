@@ -86,3 +86,7 @@ The test suite verifies that Form 2553 and Form 2848/8821 state lists cleanly pa
 ## License
 
 MIT
+
+## Documentation
+
+Full IRS routing tables and ITU-T Group 3 preflight docs: [irs-fax-preflight.readthedocs.io](https://irs-fax-preflight.readthedocs.io/en/latest/)
