@@ -93,3 +93,21 @@ Full IRS routing tables and ITU-T Group 3 preflight docs: [irs-fax-preflight.rea
 - [IRS Form 2553, SS-4 & 2848 Fax Routing Quick Checklist (Telegraph)](https://telegra.ph/IRS-Form-2553-SS-4--2848-Fax-Routing-and-Group-3-Preflight-Checklist-12-22)
 - [How to Fax IRS Form 2553 & SS-4 Without a Subscription (Blog)](https://flatfeefax.blogspot.com/2026/12/how-to-fax-irs-form-2553-and-ss-4.html)
 - **GitBook IRS Fax Routing Reference (DR 92)**: https://flatfeefax.gitbook.io/flatfeefax-docs/
+
+## Model Context Protocol (MCP) Server
+
+Run this repository directly as a zero-dependency stdio MCP server exposing `lookup_irs_fax_route`, `normalize_us_canada_fax_number`, and `evaluate_fax_preflight`:
+
+```json
+{
+  "mcpServers": {
+    "irs-fax-preflight": {
+      "command": "node",
+      "args": ["mcp-server.mjs"]
+    }
+  }
+}
+```
+
+- **One-Time Online Fax & Free 204x196 DPI Preview**: https://flatfeefax.com/
+- **IRS Fax Directory by State**: https://flatfeefax.com/fax-to-irs

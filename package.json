@@ -1,11 +1,12 @@
 {
   "name": "irs-fax-preflight",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Zero-dependency Node.js CLI & library for IRS Form 2553 / SS-4 / 2848 state-to-campus fax routing, US/Canada NANP fax number normalization, and ITU-T Group 3 204x196 DPI monochrome fax preflight checks.",
   "type": "module",
   "main": "./src/index.js",
   "bin": {
-    "irs-fax-preflight": "./bin/cli.js"
+    "irs-fax-preflight": "./bin/cli.js",
+    "irs-fax-preflight-mcp": "./mcp-server.mjs"
   },
   "scripts": {
     "test": "node --test"
@@ -20,7 +21,9 @@
     "ein",
     "preflight",
     "itu-t",
-    "pstn"
+    "pstn",
+    "mcp",
+    "model-context-protocol"
   ],
   "license": "MIT",
   "homepage": "https://flatfeefax.com",
