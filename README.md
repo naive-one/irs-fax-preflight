@@ -111,3 +111,4 @@ Run this repository directly as a zero-dependency stdio MCP server exposing `loo
 
 - **One-Time Online Fax & Free 204x196 DPI Preview**: https://flatfeefax.com/
 - **IRS Fax Directory by State**: https://flatfeefax.com/fax-to-irs
+- **Hashnode Engineering Note**: https://flatfeefax.hashnode.dev/engineering-itu-t-group-3-204x196-dpi-1-bit-fax-preflight-and-irs-state-campus-routing-in-node-js
