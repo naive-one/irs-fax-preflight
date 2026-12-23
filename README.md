@@ -92,3 +92,4 @@ MIT
 Full IRS routing tables and ITU-T Group 3 preflight docs: [irs-fax-preflight.readthedocs.io](https://irs-fax-preflight.readthedocs.io/en/latest/)
 - [IRS Form 2553, SS-4 & 2848 Fax Routing Quick Checklist (Telegraph)](https://telegra.ph/IRS-Form-2553-SS-4--2848-Fax-Routing-and-Group-3-Preflight-Checklist-12-22)
 - [How to Fax IRS Form 2553 & SS-4 Without a Subscription (Blog)](https://flatfeefax.blogspot.com/2026/12/how-to-fax-irs-form-2553-and-ss-4.html)
+- **GitBook IRS Fax Routing Reference (DR 92)**: https://flatfeefax.gitbook.io/flatfeefax-docs/
