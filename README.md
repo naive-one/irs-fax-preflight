@@ -117,3 +117,6 @@ Run this repository directly as a zero-dependency stdio MCP server exposing `loo
 - **Hashnode Engineering Note**: https://flatfeefax.hashnode.dev/engineering-itu-t-group-3-204x196-dpi-1-bit-fax-preflight-and-irs-state-campus-routing-in-node-js
 - [Static Routing & Group 3 Reference (GitHub Pages)](https://naive-one.github.io/irs-fax-preflight/)
 - [FlatFeeFax Technical Docs (GitBook)](https://flatfeefax.gitbook.io/flatfeefax-docs/)
+- [Simulating ITU-T Group 3 204x196 DPI Binarization in HTML5 Canvas (DEV.to)](https://dev.to/jian_hu/simulating-itu-t-group-3-204x196-dpi-1-bit-fax-binarization-in-html5-canvas-24d6)
+- [FlatFeeFax Product Profile (Indie Hackers)](https://www.indiehackers.com/product/flatfeefax)
+- [FlatFeeFax Launch Listing (DevHunt)](https://devhunt.org/tool/flatfeefax)
