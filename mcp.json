@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "irs-fax-preflight": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "github:naive-one/irs-fax-preflight"
+      ]
+    }
+  }
+}

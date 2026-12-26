@@ -1,0 +1,35 @@
+{
+  "name": "flatfeefax",
+  "displayName": "FlatFeeFax IRS Fax Preflight",
+  "version": "1.2.0",
+  "description": "Look up US IRS Form 2553, SS-4, and 2848/8821 state-to-campus fax numbers, normalize US/Canada NANP fax destinations, and run ITU-T Group 3 204x196 DPI monochrome fax preflight checks.",
+  "author": {
+    "name": "FlatFeeFax",
+    "email": "support@flatfeefax.com"
+  },
+  "homepage": "https://flatfeefax.com/",
+  "repository": "https://github.com/naive-one/irs-fax-preflight",
+  "license": "MIT",
+  "logo": "assets/logo.svg",
+  "keywords": [
+    "fax",
+    "irs",
+    "mcp",
+    "form-2553",
+    "form-ss4",
+    "form-2848",
+    "flatfeefax",
+    "pdf",
+    "preflight"
+  ],
+  "category": "productivity",
+  "tags": [
+    "fax",
+    "irs",
+    "mcp",
+    "tax-forms",
+    "pdf",
+    "preflight"
+  ],
+  "mcpServers": "./mcp.json"
+}

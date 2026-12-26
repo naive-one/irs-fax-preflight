@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <title>FlatFeeFax</title>
+  <style>:root{color:#1D4ED8}@media(prefers-color-scheme:dark){:root{color:#60A5FA}}</style>
+  <g fill="currentColor">
+    <path d="M6.5 3H19.5L25.5 9V14.2H6.5Z M3 18H29V23.5H21L16 29L11 23.5H3Z"/>
+  </g>
+</svg>

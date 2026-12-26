@@ -122,3 +122,6 @@ Run this repository directly as a zero-dependency stdio MCP server exposing `loo
 - [Simulating ITU-T Group 3 204x196 DPI Binarization in HTML5 Canvas (DEV.to)](https://dev.to/jian_hu/simulating-itu-t-group-3-204x196-dpi-1-bit-fax-binarization-in-html5-canvas-24d6)
 - [FlatFeeFax Product Profile (Indie Hackers)](https://www.indiehackers.com/product/flatfeefax)
 - [FlatFeeFax Launch Listing (DevHunt)](https://devhunt.org/tool/flatfeefax)
+- [Go Module Package Docs (pkg.go.dev)](https://pkg.go.dev/github.com/naive-one/irs-fax-preflight)
+- [Go Supply Chain Security Page (Socket.dev)](https://socket.dev/go/package/github.com/naive-one/irs-fax-preflight)
+- [IRS Form 2553, SS-4 & 4506-T Fax Routing Engineering Guide (Mataroa)](https://flatfeefaxguide.mataroa.blog/blog/irs-form-2553-ss-4-4506-t-fax-routing-and-204x196-dpi-group-3-preflight-guide/)
