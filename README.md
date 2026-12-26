@@ -114,6 +114,8 @@ Run this repository directly as a zero-dependency stdio MCP server exposing `loo
 
 - **One-Time Online Fax & Free 204x196 DPI Preview**: https://flatfeefax.com/
 - **IRS Fax Directory by State**: https://flatfeefax.com/fax-to-irs
+- **IRS Form 4506-T RAIVS Fax Numbers (Rev. 4-2025 Dual Charts)**: https://flatfeefax.com/fax-irs-form-4506-t
+- **Office Depot & OfficeMax Fax Cost Alternative**: https://flatfeefax.com/office-depot-fax-alternative
 - **Hashnode Engineering Note**: https://flatfeefax.hashnode.dev/engineering-itu-t-group-3-204x196-dpi-1-bit-fax-preflight-and-irs-state-campus-routing-in-node-js
 - [Static Routing & Group 3 Reference (GitHub Pages)](https://naive-one.github.io/irs-fax-preflight/)
 - [FlatFeeFax Technical Docs (GitBook)](https://flatfeefax.gitbook.io/flatfeefax-docs/)
