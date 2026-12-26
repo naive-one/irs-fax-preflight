@@ -83,6 +83,9 @@ npm test
 
 The test suite verifies that Form 2553 and Form 2848/8821 state lists cleanly partition all 50 US states plus DC with zero overlaps or omissions, validates NANP prefix rules, and tests preflight checks.
 
+- **MCPServers.org Listing**: https://mcpservers.org/servers/naive-one/irs-fax-preflight
+- **Website Launches Directory**: https://websitelaunches.com/site/flatfeefax.com
+
 ## License
 
 MIT
