@@ -1,5 +1,7 @@
 # irs-fax-preflight
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-naive-one-irs-fax-preflight-0b6e8c55/badge.svg)](https://www.tensorblock.co/mcp/servers/github-naive-one-irs-fax-preflight-0b6e8c55)
+
 Zero-dependency Node.js CLI and dataset for **US IRS state-to-campus fax routing** (Forms 2553, SS-4, and 2848/8821), **US/Canada NANP fax number normalization**, and **ITU-T Group 3 (204×196 DPI monochrome) fax preflight checks**.
 
 Built to back the interactive state lookup and local browser preview inside [FlatFeeFax](https://flatfeefax.com/) — a pay-per-fax tool for one-time US/Canada faxes without recurring subscriptions.
